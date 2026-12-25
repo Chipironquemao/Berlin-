@@ -1,0 +1,215 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="robots" content="noindex">
+<meta name="apple-mobile-web-app-title" content="Berlín">
+<style>body{margin:0}img{max-width:100%}[hidden]{display:none!important}</style>
+<title>Berlín en Navidad</title>
+<meta name="claude:search" content="Guía de bolsillo de un viaje a Berlín del 26 de diciembre al 1 de enero, con aspecto de app de iPhone. Cada día muestra el billete de transporte, un recorrido tranquilo por momentos y mapas, además de reservas, sitios favoritos y frases útiles.">
+<meta name="claude:viewport-fit-sides" content="cover">
+<style>
+/* Layout: menú lateral + listas agrupadas estilo iOS; cada día empieza por el billete */
+:root{--bg:#f2f2f7;--card:#fff;--fg:#000;--mut:#63636a;--sep:#d8d8dc;--tint:#0066d6;--ok:#248a3d;--warn:#fff3da;--warnfg:#7a4b00;--bar:rgba(242,242,247,.92);--yellow:#ffd500;--c:#c8102e;--f:-apple-system,BlinkMacSystemFont,'SF Pro Text',system-ui,'Helvetica Neue',Arial,sans-serif}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#000;--card:#1c1c1e;--fg:#fff;--mut:#a1a1a8;--sep:#38383a;--tint:#409cff;--ok:#30b556;--warn:#33270a;--warnfg:#ffd57a;--bar:rgba(0,0,0,.9);color-scheme:dark}}
+:root[data-theme="dark"]{--bg:#000;--card:#1c1c1e;--fg:#fff;--mut:#a1a1a8;--sep:#38383a;--tint:#409cff;--ok:#30b556;--warn:#33270a;--warnfg:#ffd57a;--bar:rgba(0,0,0,.9);color-scheme:dark}
+*{box-sizing:border-box}
+body{background:var(--bg);color:var(--fg);font:16px/1.45 var(--f);-webkit-font-smoothing:antialiased}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);z-index:12;background:var(--bg)}
+button,input{font:inherit;color:inherit}button{cursor:pointer}
+a:focus-visible,button:focus-visible,input:focus-visible{outline:3px solid var(--tint);outline-offset:2px}
+.top{position:sticky;top:env(safe-area-inset-top,0px);z-index:11;background:var(--bar);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border-bottom:.5px solid var(--sep);display:grid;grid-template-columns:44px 1fr 44px;align-items:center;padding-block:6px;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}
+.burger{width:44px;height:40px;border:0;background:none;color:var(--tint);font-size:1.5rem;padding:0;text-align:left}
+.top b{text-align:center;font-size:1.05rem;min-width:0}
+.side{position:fixed;inset:0 auto 0 0;width:min(300px,84vw);background:var(--bg);z-index:30;transform:translateX(-105%);visibility:hidden;transition:transform .25s,visibility .25s;overflow-y:auto;padding:calc(env(safe-area-inset-top,0px) + 16px) 16px calc(env(safe-area-inset-bottom,0px) + 24px) max(16px,env(safe-area-inset-left,0px))}
+.side.open{transform:none;visibility:visible;box-shadow:0 0 30px rgba(0,0,0,.3)}
+.side h1{margin:0 0 14px;font-size:1.7rem;font-weight:800;letter-spacing:-.02em}
+.side small{display:block;margin:18px 12px 6px;color:var(--mut);font-size:.82rem}
+.side .list button{display:flex;gap:12px;align-items:center;width:100%;border:0;background:none;padding:12px;text-align:left}
+.side .list button[aria-current="page"]{background:var(--tint);color:#fff}
+.dot{width:11px;height:11px;border-radius:50%;background:var(--k);flex:none}
+.veil{position:fixed;inset:0;background:rgba(0,0,0,.35);z-index:20}
+main{max-width:620px;margin:0 auto;padding-block:8px 110px;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}
+@media (min-width:900px){.side{transform:none;visibility:visible;box-shadow:none;border-right:.5px solid var(--sep)}.side.open{box-shadow:none}.veil,.top{display:none!important}.shell{margin-left:300px}main{padding-top:24px}}
+h2{margin:14px 0 4px;font-size:1.9rem;font-weight:800;line-height:1.12;letter-spacing:-.022em;text-wrap:balance}
+h3{margin:26px 0 8px;font-size:1.3rem;font-weight:700;letter-spacing:-.01em}
+p{margin:0}
+.j{text-align:justify;hyphens:auto;-webkit-hyphens:auto}
+.sub{color:var(--mut)}
+.list{background:var(--card);border-radius:14px;overflow:hidden}
+.list>*+*{border-top:.5px solid var(--sep)}
+.row{display:block;padding:13px 16px;min-width:0}
+.kv{display:flex;justify-content:space-between;gap:14px;padding:12px 16px}.kv span{color:var(--mut);flex:none}.kv b{text-align:right;min-width:0;font-weight:600}
+.pic{display:block;width:100%;height:auto;aspect-ratio:16/8;border-radius:18px}
+.card{display:block;width:100%;border:0;background:var(--card);border-radius:18px;padding:0;margin-top:12px;text-align:left;overflow:hidden}
+.card .pic{border-radius:0;aspect-ratio:16/6}
+.card div{padding:10px 16px 13px}.card b{display:block;font-size:1.12rem;line-height:1.25}.card small{color:var(--mut);font-size:.85rem}
+.ticket{background:var(--card);border-radius:14px;overflow:hidden;margin-top:14px}
+.ticket header{background:var(--yellow);color:#111;padding:12px 16px}
+.ticket header small{display:block;font-weight:600}
+.ticket header b{display:block;font-size:1.15rem;line-height:1.25;overflow-wrap:anywhere}
+.ticket .kv+.kv,.ticket .row{border-top:.5px solid var(--sep)}
+.warn{background:var(--warn);color:var(--warnfg);border-radius:14px;padding:12px 16px;margin-top:12px;font-size:.95rem}
+.stop{display:flex;gap:12px;padding:13px 16px}
+.stop>div{flex:1;min-width:0}
+.chk{flex:none;width:26px;height:26px;margin:0;border-radius:50%;border:2px solid var(--sep);background:none;padding:0;color:#fff;font-weight:700;line-height:1}
+.chk[aria-pressed="true"]{background:var(--ok);border-color:var(--ok)}
+.stop b.n{display:block;line-height:1.3;margin-bottom:2px}
+.stop p{font-size:.95rem;color:var(--mut)}
+.links{display:flex;flex-wrap:wrap;gap:6px 18px;margin-top:6px}
+.links a,.link{color:var(--tint);text-decoration:none;font-size:.95rem;font-weight:500}
+label.todo{display:flex;gap:12px;padding:13px 16px}label.todo input{width:22px;height:22px;flex:none;margin:0;accent-color:var(--ok)}label.todo span{min-width:0;flex:1}
+.pager{display:flex;justify-content:space-between;gap:10px;margin-top:24px}
+.pager button{border:0;background:var(--card);color:var(--tint);border-radius:12px;padding:11px 18px;font-weight:600}
+.home{position:fixed;right:calc(14px + env(safe-area-inset-right,0px));bottom:calc(14px + env(safe-area-inset-bottom,0px));background:var(--tint);color:#fff;font-weight:600;text-decoration:none;border-radius:999px;padding:13px 20px;box-shadow:0 6px 18px rgba(0,0,0,.25);z-index:10}
+@media (prefers-reduced-motion:reduce){.side{transition:none}}
+</style>
+</head>
+<body>
+
+
+<div class="top"><button class="burger" id="burger" aria-label="Abrir menú" aria-expanded="false">☰</button><b id="title">Inicio</b><span></span></div>
+<div class="veil" id="veil" hidden></div>
+<nav class="side" id="side" aria-label="Secciones"></nav>
+<div class="shell"><main id="main" lang="es"></main></div>
+<a class="home" id="home" target="_blank" rel="noopener">🏠 Volver a casa</a>
+<script>
+const HOME="Brauhausstraße 7, 13086 Berlin";
+const gm=q=>"https://www.google.com/maps/search/?api=1&query="+encodeURIComponent(q);
+const way=(to,from=HOME)=>"https://www.google.com/maps/dir/?api=1&travelmode=transit&origin="+encodeURIComponent(from)+"&destination="+encodeURIComponent(to);
+const walk=r=>{const s=r.map(encodeURIComponent);return "https://www.google.com/maps/dir/?api=1&travelmode=walking&origin="+s[0]+"&destination="+s[s.length-1]+"&waypoints="+s.slice(1,-1).join("%7C")};
+const ext=(u,t)=>`<a href="${u}" target="_blank" rel="noopener">${t}</a>`;
+// Billetes
+const GRUPO={n:"24-Stunden-Karte Kleingruppe · Berlin AB",en:"En inglés: 24-hour small group ticket",p:"35,30 € los cuatro",b:"Máquina de cualquier estación o tranvía, o app BVG",v:"Selladlo en la validadora justo antes del primer viaje. Dura 24 horas."};
+const SUELTOS=(extra)=>({n:"Einzelfahrausweis · Berlin AB",en:"En inglés: single ticket. Coged 4 cada vez",p:"4 € por persona y viaje. "+extra,b:"Máquina de cualquier estación o tranvía, o app BVG",v:"Un billete por persona para cada trayecto, ida y vuelta por separado. Selladlo antes de subir."});
+// Paradas: s(momento,título,texto,enlaces)
+const s=(m,n,t,...l)=>({m,n,t,l});
+const map=q=>[gm(q),"Mapa"], go=(q,f)=>[way(q,f),"Cómo llegar"], ruta=r=>[walk(r),"Ruta a pie"];
+const D=[
+{id:26,w:"Sáb",c:"#c8102e",tag:"Potsdam",h:"Potsdam sin prisas",l:"Sanssouci, paseo por el parque y mercadillo.",out:"9:30",back:"17:30",
+tk:{n:"Brandenburg-Berlin-Ticket",en:"Se llama igual en inglés. 2ª clase, hasta 5 personas",p:"36,50 € los cuatro",b:"Mejor compradlo la víspera en la app DB Navigator",v:"Vale todo el sábado y también para el bus de Potsdam. Escribid vuestros nombres en el billete."},
+a:"Sanssouci tiene hora de entrada. Ajustad la salida a la hora de vuestras entradas.",
+p:[s("Mañana","Viaje a Potsdam","Tranvía M2 hasta Alexanderplatz y allí S7 o tren RE hasta Potsdam Hbf. Contad algo más de una hora. Después, bus 695 a Sanssouci.",go("Schloss Sanssouci")),
+s("Mañana","Palacio de Sanssouci","El palacio de verano de Federico el Grande.",map("Schloss Sanssouci")),
+s("Mediodía","Parque y algo caliente","Paseo por el parque hasta donde os apetezca. El Palacio Nuevo es opcional.",map("Park Sanssouci")),
+s("Tarde","Barrio Holandés y mercadillo","Casas de ladrillo y puestos en Brandenburger Straße. Hoy el mercadillo abre de 11 a 18 h.",map("Holländisches Viertel Potsdam")),
+s("Vuelta","A casa","S7 o RE hasta Alexanderplatz y tranvía M2.",go(HOME,"Potsdam Hauptbahnhof"))]},
+{id:27,w:"Dom",c:"#6d3fb3",tag:"Mauerpark y Stasi",h:"Rastro de domingo y la Stasi",l:"El mercadillo de segunda mano más famoso y un museo con mucha historia.",out:"10:30",back:"17:30",tk:GRUPO,
+a:"Las tiendas cierran por ser domingo. El rastro y los bares sí abren.",
+p:[s("Mañana","Desayuno cerca de casa (opcional)","torten & schnittchen, Langhansstraße 101. Pasteles caseros. Domingo de 10 a 16:30.",map("torten & schnittchen Langhansstraße 101")),
+s("Mañana","Mauerpark Flohmarkt","Segunda mano, artesanía y comida. De 10 a 17 h. Estad el rato que queráis.",go("Mauerpark Flohmarkt Berlin")),
+s("Mediodía","Comida: dim sum en Lao Xiang","Wichertstraße 43. El fin de semana es buen día para el dim sum.",map("China Restaurant Laoxiang Wichertstraße 43")),
+s("Tarde","Museo de la Stasi","La antigua sede de la policía secreta de la Alemania del Este, con los despachos tal como estaban. Hoy de 11 a 18 h.",go("Stasimuseum Berlin","Wichertstraße 43 Berlin")),
+s("Vuelta","A casa","",go(HOME,"Stasimuseum Berlin"))]},
+{id:28,w:"Lun",c:"#1a7f4b",tag:"Barrio judío y tiendas",h:"Patios, lanas y segunda mano",l:"Ruta 4 de la guía y vuestras tiendas de Mitte y Prenzlauer Berg.",out:"10:00",back:"17:30",tk:GRUPO,
+a:"Hilly's cierra los miércoles y Yarn over cierra a las 16:00 los lunes. Por eso van hoy.",
+p:[s("Mañana","Brunch en Father Carpenter","Münzstraße 21, en un patio escondido. Si hay mucha cola, a pocos pasos está Zeit für Brot y sus rollos de canela.",go("Father Carpenter Münzstraße 21")),
+s("Mañana","Ruta 4: Scheunenviertel","Hackesche Höfe, Sophienkirche, cementerio judío antiguo y Nueva Sinagoga. Tienda Ampelmann dentro de los patios y Café Cinema al lado.",ruta(["Hackesche Höfe","Sophienkirche Berlin","Heckmann Höfe","Neue Synagoge Berlin"])),
+s("Mediodía","Yarn over Berlin","Lanas. Oranienburger Straße 27, entrada por el patio. Hoy de 12 a 16 h. Cerca tenéis Oakberry (Friedrichstraße 110).",map("Yarn over Berlin Oranienburger Straße 27")),
+s("Mediodía","Comida: K'UPS","Kebab en Kastanienallee 102. Lleva efectivo.",go("K'Ups Kastanienallee 102","Oranienburger Straße 27 Berlin")),
+s("Tarde","Loretta","Ropa de segunda mano. Oderberger Straße 35, de 12 a 19 h.",map("Loretta Oderberger Straße 35")),
+s("Tarde","Zweimalschön y Hilly's","Danziger Straße 22 (tienda solidaria, de 11 a 20 h) y Kollwitzstraße 39 (de 11 a 19 h).",ruta(["Loretta Oderberger Straße 35","Zweimalschön Danziger Straße 22","Hillys Kollwitzstraße 39"])),
+s("Vuelta","Chocolate caliente y a casa","With Choc and Charme, Prenzlauer Allee 23, hasta las 18 h. Luego tranvía M2.",map("With Choc and Charme Prenzlauer Allee 23"),go(HOME,"Prenzlauer Allee 23 Berlin"))]},
+{id:29,w:"Mar",c:"#d35400",tag:"Historia y Reichstag",h:"Del Muro a la cúpula",l:"Rutas 5 y 6, la librería Dussmann y la cúpula del Reichstag.",out:"9:45",back:"17:30",tk:GRUPO,
+a:"Llevad el DNI o pasaporte de los cuatro para el Reichstag y llegad 15 minutos antes. Vale la hora que os confirmen.",
+p:[s("Mañana","Ruta 5: Kulturforum (si apetece)","Un vistazo a la Filarmónica y la Neue Nationalgalerie.",go("Berliner Philharmonie"),ruta(["Berliner Philharmonie","Neue Nationalgalerie","Gemäldegalerie Berlin"])),
+s("Mañana","Ruta 6: Topografía del Terror","Muy recomendable. Es una exposición gratuita donde estuvo la sede de la Gestapo y las SS, y explica cómo funcionaba la represión nazi. Junto a ella queda un tramo del Muro.",map("Topographie des Terrors")),
+s("Mediodía","Checkpoint Charlie","El antiguo paso fronterizo. Basta un rato.",map("Checkpoint Charlie")),
+s("Mediodía","Museo Judío (opcional)","Cuenta la historia de los judíos en Alemania, en un edificio impresionante. La exposición principal es gratis. Es interesante, pero denso: id solo si vais con ganas.",map("Jüdisches Museum Berlin")),
+s("Tarde","Dussmann","La gran librería de Friedrichstraße 90. Tiene café.",go("Dussmann Friedrichstraße 90","Checkpoint Charlie")),
+s("Tarde","Cúpula del Reichstag","A unos 15 minutos a pie de Dussmann. Vistas preciosas, sobre todo al anochecer.",map("Reichstag Berlin"),["https://visite.bundestag.de","Registro"]),
+s("Vuelta","A casa","",go(HOME,"Reichstag Berlin"))]},
+{id:30,w:"Mié",c:"#0067a5",tag:"Charlottenburg y Ku'damm",h:"Palacio y el Berlín oeste",l:"Rutas 8 y 7, pollo coreano y ositos Haribo.",out:"10:00",back:"17:30",tk:GRUPO,
+a:"Mañana las tiendas cierran pronto y el día 1 están cerradas. Si queréis comprar algo, mejor hoy.",
+p:[s("Mañana","Ruta 8: Palacio de Charlottenburg","El palacio y sus jardines. Entrar es opcional y de pago; los jardines son gratis.",go("Schloss Charlottenburg"),ruta(["Schloss Charlottenburg","Mausoleum Schlossgarten Charlottenburg","Belvedere Schlossgarten Charlottenburg"])),
+s("Mediodía","Comida: 44 CHKN","Pollo frito coreano en Kantstraße 123.",go("44 CHKN Kantstraße 123","Schloss Charlottenburg")),
+s("Tarde","Haribo Shop","Tauentzienstraße 2-3, de 10 a 20 h.",map("HARIBO Shop Tauentzienstraße")),
+s("Tarde","Ruta 7: Iglesia del Recuerdo y Ku'damm","La torre rota, su mercadillo, el Europa-Center y Fasanenstraße.",ruta(["Kaiser-Wilhelm-Gedächtniskirche","Elefantentor Berlin","Literaturhaus Berlin Fasanenstraße"])),
+s("Vuelta","A casa","U2 desde Zoologischer Garten hasta Alexanderplatz y tranvía M2.",go(HOME,"Zoologischer Garten Berlin"))]},
+{id:31,w:"Jue",c:"#ffd500",tag:"Carrera y cena en casa",h:"San Silvestre y noche en familia",l:"Ya está todo reservado. Solo hay que recoger el dorsal.",out:"10:45",back:"16:00",tk:SUELTOS("Ida y vuelta de los cuatro: 32 €."),
+a:"Para el dorsal: DNI y el Startpass. Salida de los 10 km a las 13:00.",
+p:[s("Mañana","Camino al Mommsenstadion","Tranvía M2 hasta S Prenzlauer Allee, Ringbahn hasta Westkreuz y S3 o S9 hasta Messe Süd. Una hora aproximadamente.",go("Mommsenstadion, Waldschulallee 34, Berlin")),
+s("Mañana","Recoger el dorsal","Desde las 10:00 delante del estadio.",map("Mommsenstadion Berlin"),["https://www.berliner-silvesterlauf.de/event/event-info","Web de la carrera"]),
+s("Mediodía","13:00, ¡a correr!","Ropa de abrigo para antes y después. La familia anima.",map("Mommsenstadion Berlin")),
+s("Vuelta","A casa","Ducha, descanso y cena de Nochevieja en familia.",go(HOME,"S Messe Süd Berlin"))]},
+{id:1,w:"Vie",c:"#00857c",tag:"Paseo tranquilo",h:"Año nuevo en el centro",l:"Rutas 2, 1 y 3, todas seguidas y muy llanas.",out:"11:30",back:"16:30",tk:SUELTOS("Ida y vuelta de los cuatro: 32 €."),
+a:"Festivo: tiendas cerradas. Confirmad esa mañana el horario de museos. Si estáis cansados, quedaos en casa sin remordimientos.",
+p:[s("Mañana","Ruta 2: Isla de los Museos","Catedral, Lustgarten y los grandes museos por fuera. Opcional: el Neues Museum, con el busto de Nefertiti.",go("Museumsinsel Berlin"),ruta(["Bode-Museum","Neues Museum Berlin","Berliner Dom","Schlossbrücke Berlin"])),
+s("Mediodía","Ruta 1: Bebelplatz","Zeughaus, Neue Wache, la universidad y el memorial de los libros quemados.",ruta(["Zeughaus Berlin","Neue Wache Berlin","Bebelplatz"])),
+s("Tarde","Ruta 3 y mercadillo del Ayuntamiento","Callejuelas del Nikolaiviertel y puestos junto al Rotes Rathaus.",ruta(["Berliner Dom","Nikolaikirche Berlin","Rotes Rathaus"])),
+s("Vuelta","A casa","Desde Alexanderplatz, tranvía M2.",go(HOME,"Alexanderplatz Berlin"))]}];
+const RES=[
+["v1","Sanssouci, sábado 26","Entrada con hora fijada. 14 € por persona.","https://www.spsg.de/ticket-app/entity/location/21","Comprar"],
+["n2","Cúpula del Reichstag","Gratis. Nombre y fecha de nacimiento de los cuatro. Pedid el martes 29 sobre las 15:00 o 16:00.","https://visite.bundestag.de","Registrarse"],
+["r2","Dorsal del jueves 31","La inscripción ya está hecha. Falta recogerlo desde las 10:00.","https://www.berliner-silvesterlauf.de/event/event-info","Información"]];
+// Sitios: [nombre, dirección, cuándo, nota]
+const SITIOS={"Tiendas":[["Mauerpark Flohmarkt","Bernauer Straße 63","Dom 27"],["Loretta","Oderberger Straße 35","Lun 28"],["Zweimalschön","Danziger Straße 22","Lun 28"],["Hilly's","Kollwitzstraße 39","Lun 28"],["Die Hackeschen Höfe","Rosenthaler Straße 40","Lun 28"],["Ampelmann Shop","Hackesche Höfe","Lun 28"],["Dussmann","Friedrichstraße 90","Mar 29"],["Haribo Shop","Tauentzienstraße 2","Mié 30"]],
+"Lanas":[["Yarn over Berlin","Oranienburger Straße 27","Lun 28"],["Wollparadies Fadeninsel","Oranienstraße 23","Opcional","De lunes a viernes, 11 a 19 h. Cabe el martes 29 si acortáis el museo."],["WOLLEN berlin","Lindower Straße 18","Opcional","Queda apartada. Martes 11 a 19 h, miércoles 10 a 14 h."],["Knit Knit","Linienstraße 154","Cerrada","Figura cerrada del 28 al 31."]],
+"Cafés y dulces":[["torten & schnittchen","Langhansstraße 101","Dom 27","Cerca de casa."],["With Choc and Charme","Prenzlauer Allee 23","Lun 28","El chocolate caliente."],["Café Cinema","Rosenthaler Straße 39","Lun 28","Solo efectivo."],["Zeit für Brot","Alte Schönhauser Straße 4","Lun 28","Rollos de canela."],["Oakberry açaí","Friedrichstraße 110","Lun 28"],["Choc Spot","Brunnenstraße 4","Opcional"],["Café Krümel","Stargarder Straße 73","Opcional"]],
+"Para comer":[["Father Carpenter","Münzstraße 21","Lun 28","Brunch."],["Lao Xiang","Wichertstraße 43","Dom 27","Dim sum."],["K'UPS","Kastanienallee 102","Lun 28","Kebab."],["44 CHKN","Kantstraße 123","Mié 30","Pollo coreano."],["Chén Chè","Rosenthaler Straße 13","Opcional","Vietnamita."],["Shiso Burger","Auguststraße 29C","Opcional"],["Zia Maria","Pappelallee 32A","Opcional","Pizza en porciones."],["Rüyam Gemüse Kebab","Schönhauser Allee 44A","Opcional","Muy famoso, con cola."],["Ippai","Gabriel-Max-Straße 2","Fuera de ruta","Ramen de máquina."],["Romeo's Sandwiches","Lausitzer Straße 47","Fuera de ruta","Esta semana, miércoles y jueves de 11 a 16 h."],["CharlottenBurger","Marburger Straße 14","Dudoso","Puede haber cambiado de nombre."]],
+"Cerrados estos días":[["Ramen Bones 3","Neue Bahnhofstraße 22","Cerrado"],["Pfeil & Piefke","Böckhstraße 46","Cerrado"]]};
+// Dibujos propios: cielo, suelo con nieve y un motivo por día
+const R=(x,y,w,h,f,r=0)=>`<rect x="${x}" y="${y}" width="${w}" height="${h}" rx="${r}" fill="${f}"/>`;
+const C=(x,y,r,f)=>`<circle cx="${x}" cy="${y}" r="${r}" fill="${f}"/>`;
+const P=(pts,f)=>`<polygon points="${pts}" fill="${f}"/>`;
+const rep=(n,fn)=>Array.from({length:n},(_,i)=>fn(i)).join("");
+const windows=(x,y,cols,rows,dx,dy,f)=>rep(cols*rows,i=>R(x+(i%cols)*dx,y+Math.floor(i/cols)*dy,8,14,f,4));
+const tree=(x,y)=>P(`${x},${y-52} ${x-18},${y-20} ${x+18},${y-20}`,"#2f7d5b")+P(`${x},${y-36} ${x-23},${y} ${x+23},${y}`,"#276a4d")+R(x-3,y,6,10,"#7a5a3a");
+const dome=(x,y,r,f)=>`<path d="M${x-r} ${y}a${r} ${r} 0 0 1 ${2*r} 0z" fill="${f}"/>`;
+const SKY={m:["#b9dcef","#fdf3dc"],hero:["#173a63","#f2a65a"],26:["#8ec9ee","#dff1fb"],27:["#f6b08a","#fde6cf"],28:["#8ec9ee","#dff1fb"],29:["#9ad3c2","#e3f4ee"],30:["#7fb3e8","#e8dcf5"],31:["#0f1430","#3a2a5c"],1:["#b9dcef","#fdf3dc"]};
+const ART={
+hero:()=>rep(9,i=>R(i*46,135-[40,62,34,52,45,70,38,58,42][i],40,100,"#22345a"))+R(252,28,6,130,"#e9edf2")+C(255,62,17,"#cfd6df")+R(238,60,34,4,"#8c96a6")+R(254,8,2,22,"#e8505b")+R(60,100,110,6,"#ffd500")+rep(6,i=>R(64+i*20,106,7,52,"#ffd500"))+R(92,88,46,12,"#ffd500"),
+26:()=>R(0,128,400,30,"#8fb07a")+rep(3,i=>R(70+i*20,128+i*10,260-i*40,6,"#d9b36c"))+R(70,82,260,46,"#f2cc55")+dome(200,82,34,"#4f9a8a")+R(197,34,6,16,"#c9a227")+windows(82,94,6,1,16,0,"#fff6dd")+windows(232,94,6,1,16,0,"#fff6dd")+R(186,96,28,32,"#8a5a44",13)+tree(36,148)+tree(366,148),
+27:()=>R(60,92,280,66,"#f0c75e")+P("55,94 200,66 345,94","#c56b45")+R(172,64,56,94,"#f6d57c")+dome(200,64,26,"#4f9a8a")+R(197,22,6,18,"#c9a227")+windows(76,108,6,2,16,24,"#8a5a44")+windows(236,108,6,2,16,24,"#8a5a44")+R(190,128,20,30,"#8a5a44",9)+tree(30,148)+tree(372,148),
+28:()=>R(130,88,140,70,"#d9c7a3")+rep(7,i=>R(138+i*19,100,8,58,"#f3e6c8"))+dome(200,88,42,"#4f9a8a")+R(196,30,8,18,"#c9a227")+dome(148,88,18,"#4f9a8a")+dome(252,88,18,"#4f9a8a")+tree(60,148)+tree(340,148),
+29:()=>P("40,158 40,90 100,62 135,96 190,50 215,158","#e3b23c")+rep(4,i=>R(60+i*34,120,14,38,"#b98a24"))+rep(6,i=>R(228+i*26,82,23,76,["#e8505b","#3d8bd4","#f4a261","#7b61c4","#2a9d8f","#e76f9b"][i],3))+R(226,76,160,8,"#c3c8cf",4)+C(268,118,13,"#fff")+C(322,108,9,"#ffd500"),
+30:()=>R(60,96,100,62,"#c96f4a")+R(70,50,26,50,"#c96f4a")+R(124,50,26,50,"#c96f4a")+P("68,52 83,10 98,52","#3f7f6f")+P("122,52 137,10 152,52","#3f7f6f")+R(220,82,130,76,"#b5523b")+dome(285,82,38,"#e3b23c")+R(282,28,6,20,"#e3b23c")+dome(234,82,15,"#e3b23c")+dome(336,82,15,"#e3b23c")+windows(236,108,7,1,16,0,"#f6dfb0")+R(98,122,24,36,"#6b3424",11),
+31:()=>rep(3,k=>{const x=[80,310,235][k],y=[48,40,70][k],f=["#ffd500","#e8505b","#5ad1c0"][k];return rep(10,i=>C(x+Math.cos(i*.628)*26,y+Math.sin(i*.628)*26,3,f)+C(x+Math.cos(i*.628)*14,y+Math.sin(i*.628)*14,2,f))})+C(188,76,11,"#ffd9b3")+`<path d="M186 90L176 120M176 120L156 134L150 152M176 120L198 132L196 154M183 98L162 104L152 92M184 98L204 112L218 102" stroke="#ffd500" stroke-width="9" fill="none" stroke-linecap="round" stroke-linejoin="round"/>`+R(178,98,16,12,"#fff",3),
+m:()=>rep(3,i=>{const x=52+i*104;return R(x,104,88,54,"#8a5a3a")+R(x+8,112,72,28,"#ffd97a")+P(`${x-8},106 ${x+44},68 ${x+96},106`,["#c8102e","#1a7f4b","#0067a5"][i])+C(x+26,132,7,"#e8505b")+C(x+46,132,7,"#3d8bd4")+C(x+64,132,7,"#2f7d5b")}),
+1:()=>C(320,46,24,"#ffcf5c")+`<ellipse cx="200" cy="150" rx="170" ry="34" fill="#5b9fc9"/>`+[150,238].map(x=>`<ellipse cx="${x}" cy="142" rx="20" ry="9" fill="#fff"/><path d="M${x+14} 140q14-4 6-22q-2-7 6-7" stroke="#fff" stroke-width="5" fill="none"/>`+P(`${x+25},108 ${x+34},112 ${x+25},115`,"#f28c28")).join("")+tree(40,132)+tree(72,124)+tree(360,134)};
+function pic(k,label){const s=SKY[k],id="g"+k+Math.random().toString(36).slice(2,6);
+ return `<svg class="pic" viewBox="0 0 400 180" preserveAspectRatio="xMidYMax slice" role="img" aria-label="${label}"><defs><linearGradient id="${id}" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="${s[0]}"/><stop offset="1" stop-color="${s[1]}"/></linearGradient></defs><rect width="400" height="180" fill="url(#${id})"/>${ART[k]()}<path d="M0 158q100-12 200 0t200 0v22H0z" fill="#f4f7fb"/>${rep(34,i=>C(Math.abs(Math.sin(i*12.9898)*43758.5453)%1*400,Math.abs(Math.sin(i*78.233)*43758.5453)%1*140,1.6,"#fff"))}</svg>`}
+
+
+const store=(k,v)=>{try{if(v===undefined)return JSON.parse(localStorage.getItem(k));localStorage.setItem(k,JSON.stringify(v))}catch(e){return null}};
+let done=store("berlin-res")||{},seen=store("berlin-seen3")||{};
+const $=id=>document.getElementById(id),key=d=>"d"+d.id,now=new Date();
+const today=D.find(d=>d.id===((now.getFullYear()===2026&&now.getMonth()===11&&now.getDate()>=26)?now.getDate():(now.getFullYear()===2027&&now.getMonth()===0&&now.getDate()===1)?1:0));
+const TITLES={inicio:"Inicio",transporte:"Transporte",reservas:"Reservas",sitios:"Vuestros sitios",util:"Frases y ayuda"};
+const DIBUJO={26:26,27:"m",28:30,29:29,30:27,31:31,1:28};
+const card=d=>`<button class="card" data-go="d${d.id}">${pic(DIBUJO[d.id],d.h)}<div><small>${d===today?"HOY · ":""}${d.w} ${d.id} · ${d.tag}</small><b>${d.h}</b></div></button>`;
+const kv=(a,b)=>`<div class="kv"><span>${a}</span><b>${b}</b></div>`;
+const ticket=(t,label)=>`<section class="ticket"><header><small>${label}</small><b>${t.n}</b></header>${kv("Precio",t.p)}<div class="row"><p>${t.en}.</p></div><div class="row"><p class="j">${t.v}</p></div><div class="row"><p class="sub">${t.b}.</p></div></section>`;
+const V={
+inicio(){return `${pic("hero","Silueta de Berlín nevada")}<h2>Berlín en familia</h2><p class="sub">26 de diciembre a 1 de enero, a vuestro ritmo.</p>${today?"<h3>Hoy</h3>"+card(today):""}<h3>La semana</h3>${D.filter(d=>d!==today).map(card).join("")}`},
+transporte(){return `<h2>Transporte</h2><p class="sub">No hay un solo billete para toda la semana. Esta es la combinación más barata para los cuatro.</p><h3>Qué comprar cada día</h3><div class="list">${kv("Sáb 26","Brandenburg-Berlin-Ticket · 36,50 €")}${[["Dom 27"],["Lun 28"],["Mar 29"],["Mié 30"]].map(d=>kv(d[0],"Kleingruppe AB · 35,30 €")).join("")}${kv("Jue 31","8 Einzelfahrausweis AB · 32 €")}${kv("Vie 1","8 Einzelfahrausweis AB · 32 €")}${kv("Sáb 2, al aeropuerto","4 Einzelfahrausweis ABC · 20,80 €")}</div>
+<h3>En la máquina</h3><div class="list"><div class="row"><p class="j">Tocad la bandera o la palabra <b>English</b> antes de elegir. <b>AB</b> es Berlín. <b>ABC</b> incluye el aeropuerto BER y Potsdam.</p></div><div class="row"><p class="j">Los billetes de papel se sellan en la cajita validadora, en el andén o dentro del tranvía. Los de la app BVG no se sellan.</p></div></div>
+<h3>Si os perdéis</h3><div class="list"><div class="row"><p lang="de"><b>Ich möchte zur Brauhausstraße 7, 13086 Berlin (Weißensee).</b></p><p class="sub">Quiero ir a esta dirección.</p></div></div>`},
+reservas(){return `<h2>Reservas</h2><p class="sub">Marcad cada una cuando la tengáis.</p><h3>Por adelantado</h3><div class="list">${RES.map(([k,t,d,u,l])=>`<div><label class="todo"><input type="checkbox" id="${k}" ${done[k]?"checked":""}><span><b>${t}</b><p class="j sub">${d}</p></span></label><div class="row links" style="padding-top:0;margin-left:34px">${ext(u,l)}</div></div>`).join("")}</div>
+<h3>Sin reserva</h3><div class="list"><div class="row">Museo de la Stasi, Topografía del Terror, mercadillos, Charlottenburg y los museos opcionales.</div></div>`},
+sitios(){return `<h2>Vuestros sitios</h2><p class="sub">Horarios según Google, consultados el 25 de diciembre. Pueden cambiar.</p>`+Object.entries(SITIOS).map(([g,l])=>`<h3>${g}</h3><div class="list">${l.map(([n,a,c,t])=>`<div class="row"><b>${n}</b> <span class="sub">· ${c}</span><p class="sub">${a}${t?". "+t:""}</p><div class="links">${ext(gm(n+" "+a+" Berlin"),"Mapa")}</div></div>`).join("")}</div>`).join("")},
+util(){const l=a=>`<div class="list">${a.map(x=>kv(...x)).join("")}</div>`;return `<h2>Frases y ayuda</h2><h3>Emergencias</h3>${l([["112","Ambulancia y bomberos"],["110","Policía"]])}<h3>Alemán básico</h3>${l([["Hallo","Hola"],["Danke","Gracias"],["Bitte","Por favor / de nada"],["Entschuldigung","Perdón"],["Wo ist…?","¿Dónde está…?"],["Die Rechnung, bitte","La cuenta, por favor"],["Karte oder bar?","¿Tarjeta o efectivo?"],["Frohes neues Jahr","Feliz año nuevo"]])}`}};
+function day(d){const i=D.indexOf(d),a=D[i-1],b=D[i+1];let m="",h="";
+ d.p.forEach((p,n)=>{if(p.m!==m){h+=(m?"</div>":"")+`<h3>${p.m}</h3><div class="list">`;m=p.m}
+  const k=d.id+"-"+n;h+=`<div class="stop"><button class="chk" data-seen="${k}" aria-pressed="${!!seen[k]}" aria-label="Marcar como hecho: ${p.n}">${seen[k]?"✓":""}</button><div><b class="n">${p.n}</b>${p.t?`<p class="j">${p.t}</p>`:""}<div class="links">${p.l.map(x=>ext(...x)).join("")}</div></div></div>`});
+ return `${pic(DIBUJO[d.id],d.h)}<h2>${d.h}</h2><p class="sub">${d.l}</p>${ticket(d.tk,"Billete de hoy")}<div class="list" style="margin-top:12px">${kv("Salir de casa","hacia las "+d.out)}${kv("Volver a casa","hacia las "+d.back)}</div><div class="warn">${d.a}</div>${h}</div>
+ <div class="pager">${a?`<button data-go="d${a.id}">‹ ${a.w} ${a.id}</button>`:"<span></span>"}${b?`<button data-go="d${b.id}">${b.w} ${b.id} ›</button>`:""}</div>`}
+const sb=(go,label,k)=>`<button data-go="${go}">${k?`<i class="dot" style="--k:${k}"></i>`:""}${label}</button>`;
+$("side").innerHTML=`<h1>Berlín</h1><div class="list">${sb("inicio","Inicio")}</div><small>DÍAS</small><div class="list">${D.map(d=>sb(key(d),`${d.w} ${d.id} · ${d.tag}`,d.c)).join("")}</div><small>EL VIAJE</small><div class="list">${["transporte","reservas","sitios","util"].map(k=>sb(k,TITLES[k])).join("")}</div>`;
+$("home").href="https://www.google.com/maps/dir/?api=1&travelmode=transit&destination="+encodeURIComponent(HOME);
+let view="inicio";
+function menu(o){$("side").classList.toggle("open",o);$("veil").hidden=!o;$("burger").setAttribute("aria-expanded",o)}
+function render(){const d=D.find(x=>key(x)===view);$("main").innerHTML=d?day(d):V[view]();$("title").textContent=d?d.w+" "+d.id+(d===today?" · Hoy":""):TITLES[view];
+ document.querySelectorAll("#side [data-go]").forEach(b=>b.dataset.go===view?b.setAttribute("aria-current","page"):b.removeAttribute("aria-current"))}
+function show(v,push){view=(D.some(x=>key(x)===v)||V[v])?v:"inicio";render();menu(false);if(push){try{history.replaceState(null,"","#"+view)}catch(e){}scrollTo(0,0)}}
+document.addEventListener("click",e=>{if(e.target.id==="veil")return menu(false);const t=e.target.closest("button");if(!t)return;
+ if(t.id==="burger")menu(true);else if(t.dataset.go)show(t.dataset.go,true);
+ else if(t.dataset.seen){const k=t.dataset.seen;seen[k]=!seen[k];store("berlin-seen3",seen);t.setAttribute("aria-pressed",seen[k]);t.textContent=seen[k]?"✓":""}});
+document.addEventListener("change",e=>{if(e.target.matches(".todo input")){done[e.target.id]=e.target.checked;store("berlin-res",done)}});
+document.addEventListener("keydown",e=>{if(e.key==="Escape")menu(false)});
+addEventListener("hashchange",()=>show(location.hash.slice(1)));
+show(location.hash.slice(1));
+</script>
+</body>
+</html>
